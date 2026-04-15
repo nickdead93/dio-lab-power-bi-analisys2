@@ -1,8 +1,5 @@
 # 📊 Desafio Power BI Analyst - Relatório Financeiro Sample Financials
 
-![Power BI](https://img.shields.io/badge/Power%20BI-FF0000?style=for-the-badge&logo=powerbi&logoColor=white)
-![DIO](https://img.shields.io/badge/DIO-Orange?style=for-the-badge&logo=powerbi&logoColor=white)
-
 Projeto desenvolvido como parte do **Bootcamp Power BI Analyst** da DIO.
 
 ---
@@ -58,3 +55,19 @@ O objetivo foi construir um dashboard **mais elaborado**, interativo e profissio
 - **Power BI Service** (publicação e compartilhamento)
 - **Sample Financials** (dataset oficial da Microsoft)
 
+---
+
+## 📸 Screenshots do Relatório
+
+**Página 1 - Dashboard Principal**  
+![Página 1 - Dashboard](filtro.png)
+
+**Página 2 - Análise Detalhada**  
+![Página 2 - Análise Detalhada](image.png)
+
+---
+
+## 👨‍💻 Autor
+
+**Nicolas**  
+Aluno do Bootcamp Power BI Analyst - DIO
